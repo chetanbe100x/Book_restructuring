@@ -1,10 +1,13 @@
 __pycache__/
 *.py[cod]
 
-# Generated book build artifacts
-framework_stage/books/*/input/
-framework_stage/books/*/output/
-framework_stage/books/*/review/
+# Book workspace source inputs and generated artifacts
+framework_stage/books/*/input/*
+!framework_stage/books/*/input/README.md
+framework_stage/books/*/output/*
+!framework_stage/books/*/output/README.md
+framework_stage/books/*/review/*
+!framework_stage/books/*/review/README.md
 framework_stage/books/*/work/*.docx
 framework_stage/books/*/work/*report*.json
 framework_stage/books/*/work/compiled_content*.json
