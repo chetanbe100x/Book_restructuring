@@ -17,7 +17,10 @@ python scripts/inventory_sources.py books/<book-slug>
 python scripts/profile_book.py books/<book-slug> --subject-rule chemistry
 ```
 
-The scaffold creates `input/`, `output/`, `work/`, and `review/`. Read `references/content_manifest.md` before creating `work/compiled_content.json`. Record `source_ids` and confidence for every manifest section.
+The scaffold creates `input/`, `output/`, `work/`, and `review/`.
+For the full framework-led flow, run `python scripts/run_book_job.py "<book-name>" --subject-rule <subject>`. It runs deterministic stages and writes `work/ai_handoff.json` when AI must contribute. Repeat the command after the skill creates the requested artifacts.
+
+Read `references/content_manifest.md` before creating `work/compiled_content.json`. Record `source_ids` and confidence for every manifest section.
 
 The workflow creates or maintains work/job.json, work/source_manifest.json, and work/numbering_review.json; these are local job artifacts and should not be manually added to a cloned skeleton.
 

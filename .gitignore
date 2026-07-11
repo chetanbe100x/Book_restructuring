@@ -12,6 +12,7 @@ framework_stage/books/*/work/job.json
 framework_stage/books/*/work/source_manifest.json
 framework_stage/books/*/work/numbering_review.json
 framework_stage/books/*/work/compiled_content.json
+framework_stage/books/*/work/ai_handoff.json
 framework_stage/books/*/work/*.docx
 framework_stage/books/*/work/*report*.json
 framework_stage/books/*/work/compiled_content*.json

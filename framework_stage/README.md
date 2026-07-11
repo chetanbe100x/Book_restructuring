@@ -10,6 +10,15 @@ From `framework_stage/`:
 python -m pip install -r requirements.txt
 ```
 
+## Skill-driven orchestration
+
+Run the complete workflow with one command:
+
+```powershell
+python scripts/run_book_job.py "Class 10 Science Practice Booklet" --subject-rule chemistry
+```
+
+The orchestrator scaffolds the job, inventories and profiles local sources, then pauses with `work/ai_handoff.json` when AI must create the compiled-content or numbering-review artifacts. Run the same command again after the skill completes those artifacts; it then assembles and validates the final DOCX.
 ## Standard build and validation
 
 ```powershell
