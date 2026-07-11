@@ -23,6 +23,8 @@ python -m unittest discover -s tests -v
 
 Create `books/<book-slug>/work/compiled_content.json` after source review. See `references/content_manifest.md`.
 
+The book skill creates or maintains work/job.json, work/source_manifest.json, and work/numbering_review.json during scaffolding, source inventory, profiling, and review. These files are job-local and ignored by Git; do not create them manually in a clone.
+
 ## Profiles and subject rules
 
 `profile_book.py` records the book type, language mode, typography, and selected `subject_rules` in `work/job.json`. Subject rules are opt-in; repeat `--subject-rule` for multiple subjects. Add future rules under `scripts/subject_rules/<subject>.py` and register them in `scripts/subject_rules/registry.py`.

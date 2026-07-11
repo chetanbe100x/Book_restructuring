@@ -8,11 +8,15 @@ framework_stage/books/*/output/*
 !framework_stage/books/*/output/*.placeholder
 framework_stage/books/*/review/*
 !framework_stage/books/*/review/*.placeholder
+framework_stage/books/*/work/job.json
+framework_stage/books/*/work/source_manifest.json
+framework_stage/books/*/work/numbering_review.json
+framework_stage/books/*/work/compiled_content.json
 framework_stage/books/*/work/*.docx
 framework_stage/books/*/work/*report*.json
 framework_stage/books/*/work/compiled_content*.json
 framework_stage/books/*/work/figures/*
-!framework_stage/books/*/work/figures/**.placeholder
+!framework_stage/books/*/work/figures/*.placeholder
 
 # Temporary render and editor files
 *.tmp
