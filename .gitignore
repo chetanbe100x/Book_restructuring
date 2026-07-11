@@ -18,3 +18,4 @@ framework_stage/books/*/work/figures/*
 *.tmp
 *.bak
 ~$*
+/.idea/*
