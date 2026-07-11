@@ -1,0 +1,867 @@
+{
+  "book_name": "Class 10 Science Practice Booklet",
+  "sources": [
+    {
+      "name": "10th SCI_split.pdf",
+      "type": "pdf",
+      "sha256": "eee0b61ebfc8e4a6e93caa92f45af7c0f4a3181e9456ada68151c625c3d0a0b2",
+      "pages": [
+        {
+          "source_id": "10th SCI_split.pdf:p001",
+          "page": 1,
+          "text_chars": 92,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p002",
+          "page": 2,
+          "text_chars": 1,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p003",
+          "page": 3,
+          "text_chars": 743,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p004",
+          "page": 4,
+          "text_chars": 855,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p005",
+          "page": 5,
+          "text_chars": 1235,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p006",
+          "page": 6,
+          "text_chars": 1192,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p007",
+          "page": 7,
+          "text_chars": 1237,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p008",
+          "page": 8,
+          "text_chars": 1162,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p009",
+          "page": 9,
+          "text_chars": 1884,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p010",
+          "page": 10,
+          "text_chars": 1649,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p011",
+          "page": 11,
+          "text_chars": 2231,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p012",
+          "page": 12,
+          "text_chars": 2211,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p013",
+          "page": 13,
+          "text_chars": 2239,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p014",
+          "page": 14,
+          "text_chars": 2436,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p015",
+          "page": 15,
+          "text_chars": 2359,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p016",
+          "page": 16,
+          "text_chars": 2502,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p017",
+          "page": 17,
+          "text_chars": 1401,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p018",
+          "page": 18,
+          "text_chars": 2025,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p019",
+          "page": 19,
+          "text_chars": 2348,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p020",
+          "page": 20,
+          "text_chars": 2327,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p021",
+          "page": 21,
+          "text_chars": 2285,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p022",
+          "page": 22,
+          "text_chars": 1444,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p023",
+          "page": 23,
+          "text_chars": 1538,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p024",
+          "page": 24,
+          "text_chars": 1454,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p025",
+          "page": 25,
+          "text_chars": 1532,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p026",
+          "page": 26,
+          "text_chars": 1504,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p027",
+          "page": 27,
+          "text_chars": 1265,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p028",
+          "page": 28,
+          "text_chars": 1665,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p029",
+          "page": 29,
+          "text_chars": 2226,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p030",
+          "page": 30,
+          "text_chars": 1858,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p031",
+          "page": 31,
+          "text_chars": 1902,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p032",
+          "page": 32,
+          "text_chars": 2080,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p033",
+          "page": 33,
+          "text_chars": 2084,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p034",
+          "page": 34,
+          "text_chars": 1582,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p035",
+          "page": 35,
+          "text_chars": 2337,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p036",
+          "page": 36,
+          "text_chars": 2480,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p037",
+          "page": 37,
+          "text_chars": 2499,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p038",
+          "page": 38,
+          "text_chars": 2377,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p039",
+          "page": 39,
+          "text_chars": 2428,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p040",
+          "page": 40,
+          "text_chars": 2361,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p041",
+          "page": 41,
+          "text_chars": 1632,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p042",
+          "page": 42,
+          "text_chars": 1182,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p043",
+          "page": 43,
+          "text_chars": 1446,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p044",
+          "page": 44,
+          "text_chars": 1126,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p045",
+          "page": 45,
+          "text_chars": 1603,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p046",
+          "page": 46,
+          "text_chars": 1544,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p047",
+          "page": 47,
+          "text_chars": 1354,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p048",
+          "page": 48,
+          "text_chars": 896,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p049",
+          "page": 49,
+          "text_chars": 1017,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p050",
+          "page": 50,
+          "text_chars": 1991,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p051",
+          "page": 51,
+          "text_chars": 2174,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p052",
+          "page": 52,
+          "text_chars": 2439,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p053",
+          "page": 53,
+          "text_chars": 2034,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p054",
+          "page": 54,
+          "text_chars": 2134,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p055",
+          "page": 55,
+          "text_chars": 2231,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p056",
+          "page": 56,
+          "text_chars": 1771,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p057",
+          "page": 57,
+          "text_chars": 2299,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p058",
+          "page": 58,
+          "text_chars": 1967,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p059",
+          "page": 59,
+          "text_chars": 2264,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p060",
+          "page": 60,
+          "text_chars": 1382,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p061",
+          "page": 61,
+          "text_chars": 1718,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p062",
+          "page": 62,
+          "text_chars": 1516,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p063",
+          "page": 63,
+          "text_chars": 1674,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p064",
+          "page": 64,
+          "text_chars": 1966,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p065",
+          "page": 65,
+          "text_chars": 726,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p066",
+          "page": 66,
+          "text_chars": 1328,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p067",
+          "page": 67,
+          "text_chars": 2435,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p068",
+          "page": 68,
+          "text_chars": 2184,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p069",
+          "page": 69,
+          "text_chars": 1645,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p070",
+          "page": 70,
+          "text_chars": 2382,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p071",
+          "page": 71,
+          "text_chars": 2306,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p072",
+          "page": 72,
+          "text_chars": 2104,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p073",
+          "page": 73,
+          "text_chars": 1772,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p074",
+          "page": 74,
+          "text_chars": 2194,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p075",
+          "page": 75,
+          "text_chars": 2251,
+          "mode": "text"
+        },
+        {
+          "source_id": "10th SCI_split.pdf:p076",
+          "page": 76,
+          "text_chars": 1853,
+          "mode": "text"
+        }
+      ],
+      "text_native": true
+    },
+    {
+      "name": "DocScanner 8 Jul 2026 5-26 am.pdf",
+      "type": "pdf",
+      "sha256": "4248bf25b7b6be6ff3d784d790fc74f52674157f589e7e8251e2d54d5019b5b8",
+      "pages": [
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p001",
+          "page": 1,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p002",
+          "page": 2,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p003",
+          "page": 3,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p004",
+          "page": 4,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p005",
+          "page": 5,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p006",
+          "page": 6,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p007",
+          "page": 7,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p008",
+          "page": 8,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p009",
+          "page": 9,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p010",
+          "page": 10,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p011",
+          "page": 11,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p012",
+          "page": 12,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p013",
+          "page": 13,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p014",
+          "page": 14,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p015",
+          "page": 15,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p016",
+          "page": 16,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p017",
+          "page": 17,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p018",
+          "page": 18,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p019",
+          "page": 19,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p020",
+          "page": 20,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p021",
+          "page": 21,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p022",
+          "page": 22,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p023",
+          "page": 23,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p024",
+          "page": 24,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p025",
+          "page": 25,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p026",
+          "page": 26,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p027",
+          "page": 27,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p028",
+          "page": 28,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p029",
+          "page": 29,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p030",
+          "page": 30,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p031",
+          "page": 31,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p032",
+          "page": 32,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p033",
+          "page": 33,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p034",
+          "page": 34,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p035",
+          "page": 35,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p036",
+          "page": 36,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p037",
+          "page": 37,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p038",
+          "page": 38,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p039",
+          "page": 39,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p040",
+          "page": 40,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p041",
+          "page": 41,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p042",
+          "page": 42,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p043",
+          "page": 43,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p044",
+          "page": 44,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p045",
+          "page": 45,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p046",
+          "page": 46,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p047",
+          "page": 47,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p048",
+          "page": 48,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p049",
+          "page": 49,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p050",
+          "page": 50,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p051",
+          "page": 51,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p052",
+          "page": 52,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p053",
+          "page": 53,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p054",
+          "page": 54,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p055",
+          "page": 55,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p056",
+          "page": 56,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p057",
+          "page": 57,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p058",
+          "page": 58,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p059",
+          "page": 59,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p060",
+          "page": 60,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p061",
+          "page": 61,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p062",
+          "page": 62,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p063",
+          "page": 63,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p064",
+          "page": 64,
+          "text_chars": 0,
+          "mode": "scan"
+        },
+        {
+          "source_id": "DocScanner 8 Jul 2026 5-26 am.pdf:p065",
+          "page": 65,
+          "text_chars": 0,
+          "mode": "scan"
+        }
+      ],
+      "text_native": false
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "hindi-workbook": {
+    "label": "Hindi workbook",
+    "primary_language": "hi-IN",
+    "secondary_language": "en-US",
+    "language_mode": "hindi-primary",
+    "body_font": "Nirmala UI",
+    "adaptations": [
+      "Use Hindi-primary typography and Devanagari-capable font weights.",
+      "Keep Hindi and English text in paired bilingual Q&A blocks when both are present.",
+      "Tag each rich-text run with lang when the language changes."
+    ]
+  },
+  "english-textbook": {
+    "label": "English textbook",
+    "primary_language": "en-US",
+    "secondary_language": null,
+    "language_mode": "english-primary",
+    "body_font": "Arial",
+    "adaptations": [
+      "Use English-primary typography and single-language question/prose blocks.",
+      "Parse prose body text without inventing bilingual duplicates."
+    ]
+  },
+  "math-science": {
+    "label": "Math / Science",
+    "primary_language": "en-US",
+    "secondary_language": null,
+    "language_mode": "english-primary",
+    "body_font": "Arial",
+    "adaptations": [
+      "Preserve editable chemistry subscripts and superscript charges.",
+      "Store LaTeX for equations with an editable fallback or rendered equation asset.",
+      "Use diagram or figure placeholders when a source diagram needs redrawing."
+    ]
+  },
+  "mixed-language": {
+    "label": "Mixed-language",
+    "primary_language": "hi-IN",
+    "secondary_language": "en-US",
+    "language_mode": "mixed-language",
+    "body_font": "Nirmala UI",
+    "adaptations": [
+      "Tag each rich-text run with lang=hi-IN or lang=en-US.",
+      "Use paired Hindi-English text blocks for corresponding content.",
+      "Preserve the source order and do not merge translations into one sentence."
+    ]
+  }
+}

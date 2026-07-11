@@ -1,0 +1,27 @@
+{
+  "book_name": "Class 10 Science Practice Booklet",
+  "slug": "class-10-science-practice-booklet",
+  "book_type": "math-science",
+  "language_mode": "mixed-language",
+  "subject_rules": ["chemistry"],
+  "profile": {
+    "label": "Math / Science",
+    "primary_language": "en-US",
+    "secondary_language": null,
+    "language_mode": "mixed-language",
+    "body_font": "Arial",
+    "adaptations": [
+      "Preserve editable chemistry subscripts and superscript charges.",
+      "Store LaTeX for equations with an editable fallback or rendered equation asset.",
+      "Use diagram or figure placeholders when a source diagram needs redrawing."
+    ]
+  },
+  "profile_source": "manual",
+  "profile_detection": {
+    "hindi_characters": 14927,
+    "english_letters": 23838,
+    "subject_keyword_hits": 88,
+    "workbook_keyword_hits": 1,
+    "formula_like_tokens": 134
+  }
+}
