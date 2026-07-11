@@ -45,7 +45,7 @@ Read `references/content_manifest.md` before creating or editing `work/compiled_
 
 Common Unicode, Hindi, font, reporting, and DOCX behavior is subject-neutral. Subject-specific rules are opt-in modules under `scripts/subject_rules/`, registered in `subject_rules/registry.py`. Chemistry is currently supported. A new subject module must provide normalization/formatting and audit behavior, plus regression fixtures. Unknown subject names fail closed.
 
-Chemistry remains separate because formulas require semantic formatting: coefficients and physical states stay baseline, atom counts become subscripts, ionic charges become superscripts, and formulas split across runs must be reconstructed. Keep these semantics in `scripts/subject_rules/chemistry.py`; do not apply chemistry behavior to unrelated subjects. `UNICODE_CHEMISTRY_HARDENING.md` is a reference checklist for this behavior, not a separate pipeline or a requirement for every book.
+Chemistry remains separate because formulas require semantic formatting: coefficients and physical states stay baseline, atom counts become subscripts, ionic charges become superscripts, and formulas split across runs must be reconstructed. Keep these semantics in `scripts/subject_rules/chemistry.py`; do not apply chemistry behavior to unrelated subjects..
 
 ## Assembly and validation
 
